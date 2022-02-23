@@ -1,28 +1,32 @@
-Date: January 18 2022
+# Date: January 18 2022
 
-**Opening:**
-    Jan 18 2022 @ 11:30AM by Jaspreet Singh on Discord Server
+### Opening
 
-**Present:**
-    - All members were present
+Jan 18 2022 @ 11:30AM by Jaspreet Singh on Discord Server
 
-**Absent:**
-    - No members were Absent
+### Present
+All members were present
 
-**Business From The Previous Meeting:**
-    N/A
+### Absent
+No members were absent
 
-**New Business:**
-    Meeting was called to plan and start sprint 1.
-        > Update README.me
-        > Members responsibilities 
-        > Planning user-stories
+### Business From The Previous Meeting
+N/A
 
-**Additions to the Agenda:**
+### New Business
+**Meeting was called to plan and start sprint 1**
+1. Update README.me
+2. Members responsibilities 
+3. Planning user-stories
 
-**Adjournment:**
-    - Meeting ended @ 12PM
-    + Next meeting: Jan 24 @ 10AM
+### Additions to the Agenda
+N/A
 
-**Minutes submitted by:** Ryan Kim
-**Minutes approved by: **
+### Adjournment
+```diff
+- Meeting ended @ 12PM
++ Next meeting: Jan 24 @ 10AM
+```
+
+### Minutes submitted by: Ryan Kim
+### Minutes approved by: N/A
