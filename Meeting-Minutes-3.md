@@ -1,35 +1,29 @@
-Amazon clone - Meeting Minutes 3 - February 12 2022
+# Date: February 12 2022
 
-Opening:
+### Opening
+Feb 12 2022 @ 12:30PM by Mher on Discord Server
 
-    Feb 12 2022 @ 12:30PM by Mher on Discord Server
+### Present
+All members were present
 
-Present:
+### Absent
+No members were Absent
 
-     All members were present
+### Business From The Previous Meeting
+- Discuss progress from last meeting.
+- Discuss changes to make on frontend.
 
-Absent:
+### New Business
+- Discuss Sprint 1 grade and how to improve webpage.
 
-    No members were Absent
-
-Business From The Previous Meeting:
-
-    Discuss progress from last meeting.
-
-    Discuss changes to make on frontend.
-
-New Business:
-
-    Discuss Sprint 1 grade and how to improve webpage.
-
-Additions to the Agenda:
+### Additions to the Agenda
+N/A
     
+### Adjournment
+```diff 
+- Meeting ended @ 12PM
++ Next meeting: Feb 19 @ 10AM
+```
 
-Adjournment:
-
-    - Meeting ended @ 12PM
-    + Next meeting: Feb 19 @ 10AM
-
-Minutes submitted by: Ryan Kim
-
-Minutes approved by: 
+### Minutes submitted by: Ryan Kim
+### Minutes approved by: N/A
