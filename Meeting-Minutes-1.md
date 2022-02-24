@@ -1,38 +1,32 @@
-Amazon clone - Meeting Minutes 1 - January 18 2022
+# Date: January 18 2022
 
-Opening:
+### Opening
 
-    Jan 18 2022 @ 11:30AM by Jaspreet Singh on Discord Server
+Jan 18 2022 @ 11:30AM by Jaspreet Singh on Discord Server
 
-Present:
+### Present
+All members were present
 
-    All members were present
+### Absent
+No members were absent
 
-Absent:
+### Business From The Previous Meeting
+N/A
 
-    No members were Absent
+### New Business
+**Meeting was called to plan and start sprint 1**
+1. Update README.me
+2. Members responsibilities 
+3. Planning user-stories
 
-Business From The Previous Meeting:
+### Additions to the Agenda
+N/A
 
-    N/A
+### Adjournment
+```diff
+- Meeting ended @ 12PM
++ Next meeting: Jan 24 @ 10AM
+```
 
-New Business:
-
-    Meeting was called to plan and start sprint 1.
-
-        > Update README.me
-
-        > Members responsibilities 
-
-        > Planning user-stories
-
-Additions to the Agenda:
-
-Adjournment:
-
-    - Meeting ended @ 12PM
-    + Next meeting: Jan 24 @ 10AM
-
-Minutes submitted by: Ryan Kim
-
-Minutes approved by: 
+### Minutes submitted by: Ryan Kim
+### Minutes approved by: N/A
