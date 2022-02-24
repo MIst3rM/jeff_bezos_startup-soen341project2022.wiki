@@ -1,41 +1,35 @@
-Amazon clone - Meeting Minutes 2 - February 5 2022
+# Date: February 5 2022
 
-Opening:
-    Feb 5 2022 @ 11:30PM by Mher on Discord Server
+### Opening
+Feb 5 2022 @ 11:30PM by Mher on Discord Server
 
-Present:
+### Present
+- Jaspreet Singh
+- Ryan Wong
+- Noah Assayag
+- Mher Charachian
+- Ben Hitterman
+- Alexander Santelli
 
-    - Jaspreet Singh
-    - Ryan Wong
-    - Noah Assayag
-    - Mher Charachian
-    - Ben Hitterman
-    - Alexander Santelli
+### Absent
+- Ryan Kim
 
-Absent:
+### Business From The Previous Meeting
+Completed Sprint 1 - Overview
 
-    - Ryan Kim
+### New Business
+**Discussing how to divide Sprint 2 work.**
+- Browsing for available items -  @, Ryan WONG / WONG
+- Managing your profile - Mher, Jaspreet, Noah, Ben, Alex
 
-Business From The Previous Meeting:
+### Additions to the Agenda
+N/A
 
-    Completed Sprint 1 - Overview
+### Adjournment
+```diff    
+- Meeting ended @ 1PM
++ Next meeting: Feb 12 @ 11:30AM
+```
 
-New Business:
-
-    Discussing how to divide Sprint 2 work.
-
-        - Browsing for availaible items -  Mher, Ryan WONG / WONG
-
-        - Managing your profile - Mher, Jaspreet, Noah, Ben, Alex
-
-Additions to the Agenda:
-
-
-Adjournment:
-
-    - Meeting ended @ 1PM
-    + Next meeting: Feb 12 @ 11:30AM
-
-Minutes submitted by: Ryan Wong
-
-Minutes approved by: 
+### Minutes submitted by: Ryan Wong
+### Minutes approved by: N/A 
