@@ -1,38 +1,32 @@
-Amazon clone - Meeting Minutes 4 - February 19 2022
+# Date: February 19 2022
 
-Opening:
+### Opening:
+Feb 12 2022 @ 11AM by Alex on Discord Server
 
-    Feb 12 2022 @ 11AM by Alex on Discord Server
+### Present
+All members were present
 
-Present:
+### Absent
+No members were Absent
 
-    All members were present
+### Business From The Previous Meeting
+- Issues with setup have been fixed
 
-Absent:
+### New Business
+- Design work to be done
+- Password requirements added (i.e. password need to be longer, etc...)
+- Linking registration page to backend + Direct user to login page
+- Link commits to the issues *IMPORTANT*
+- Acceptance testing: Sign-in with invalid format & trying to sign-in with an account that does not exist
 
-    No members were Absent
-
-Business From The Previous Meeting:
-
-    - Issues with setup have been fixed
-
-New Business:
-
-    - Design work to be done
-    - Password requirements added (ie password need to be longer, etc...)
-    - Linking registration page to backend + Direct user to login page
-    - Link commits to the issues *IMPORTANT*
-
-    - Acceptance testing: Sign-in with invalid format & trying to sign-in with an account that does not exist
-
-
-Additions to the Agenda:
+### Additions to the Agenda
+N/A
     
+### Adjournment
+```diff
+- Meeting ended @ 12PM
++ Next meeting: Feb 23 @ 11AM
+```
 
-Adjournment:
-
-    - Meeting ended @ 12PM
-    + Next meeting: Feb 23 @ 11AM
-
-Minutes submitted by: Ryan Kim
-Minutes approved by: 
+### Minutes submitted by: Ryan Kim
+### Minutes approved by: N/A
