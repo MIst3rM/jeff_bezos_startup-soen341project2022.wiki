@@ -1,15 +1,19 @@
 Amazon clone - Meeting Minutes 1 - January 18 2022
 
 Opening:
+
     Jan 18 2022 @ 11:30AM by Jaspreet Singh on Discord Server
 
 Present:
+
     All members were present
 
 Absent:
+
     No members were Absent
 
 Business From The Previous Meeting:
+
     N/A
 
 New Business:
