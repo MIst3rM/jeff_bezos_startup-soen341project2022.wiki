@@ -31,7 +31,6 @@ Additions to the Agenda:
 Adjournment:
 
     - Meeting ended @ 12PM
-
     + Next meeting: Jan 24 @ 10AM
 
 Minutes submitted by: Ryan Kim
