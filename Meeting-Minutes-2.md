@@ -34,7 +34,6 @@ Additions to the Agenda:
 Adjournment:
 
     - Meeting ended @ 1PM
-
     + Next meeting: Feb 12 @ 11:30AM
 
 Minutes submitted by: Ryan Wong
