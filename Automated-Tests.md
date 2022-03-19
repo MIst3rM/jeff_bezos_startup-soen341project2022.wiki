@@ -1,0 +1,24 @@
+# Shopping Cart/Checkout
+* Each user can view different products, and have the option to click on a “add to cart” button or click on the “buy now” option
+* If the user decides to click on the “buy now” button, the  user will  directly be brought to the checkout page with that specific item ready to check out. 
+* If the user decides to click on the “add to cart” button, then the user will remain on the same page he/she was on, but an Icon on the top left (which contains a shopping cart) will have a number above it. This number will be incremented by one every time the user presses “add to cart”.
+* If the user presses the Icon on the top left (which contains a shopping cart), he will be  brought to the “shopping cart page”. 
+* The “shopping cart” page displays all the items in the cart, along with the quantity of each item and the displayed price.  The user will have the ability to increase or decrease the quantity of each item, and the price displayed will be edited accordingly. A delete item button will also be next to each item on the cart, and if clicked, the item will be removed from the cart.
+* At the bottom of the “shopping cart” page, a total price will be displayed (sum of all prices of items in cart). A buy now button will also be displayed near the total price, which will lead the user to a checkout page.
+* The checkout page will show the total price of the order, along with the tax price and the shipping price. Both prices will be added to the total price, and a final price will be displayed in bold. A “place order” button will be displayed at the bottom of the final price, and if clicked, the transaction will be placed, and the order will go through. The user will then be taken to a “order confirmation” page.
+
+# Seller adding product
+* As a seller, the seller can login using his username and password. The system will recognize he is a seller and bring him to a page that contains all of his previously added products. On each product, an “edit product” button will be displayed. On page, the seller will be able to press a ‘add product” button where the seller will be taken to a new page where he/she can add all the details of the product they desire to add.
+* If the seller presses “edit product”, the seller will be taken to a page where he can edit the product picture, edit the product description, and edit product price per item. If the seller presses the “confirm changes” button, the product will automatically be updated and the newly updated product will be posted on the “product page” of the website.
+* If the seller decides to press “add product” button on the original page that shows all of the seller’s products, then the seller will be taken to a new page where he/she can add all the details of the product they desire to add. Once on the “add product” page, the seller will need to upload a picture of their product, a short description of their product, and the price per item of the product.
+* The seller will then have the option to press “Confirm Add Product” button at the bottom of the page which will add the product to the list of products on the website, automatically formatting the product UI. The seller will be taken to a confirmation page which will display the new product on the website. 
+
+# Checkout Cart
+* On each item the user can click add to cart which will cause a number to be displayed over the cart. Once the user clicks the cart button, he will be redirected to the Cart page. It will display all the items in the cart as well as the total for all items. The user can choose to increase or decrease the number of items for each item which will affect the total. The user can also remove the item completely from the cart, reducing the total.
+
+# Sign In/User Profile
+* There is a button on the top right that will redirect the user to the login page. The login page will login users based on correct credientials. There is a sign-up button that will redirect users to the signup page. There a user can create an account with a valid email and password. Password must be 8 characters, contain atleast one capital, and numbers. Creating an account will add an account to the database and redirect the user to the login page where they can enter their recently made account info.
+* If the user is signed in, clicking on the profile icon will bring up the user profile page. From there a user can change the profile info. Once save is clicked, the info will be updated to the database.
+
+# Display Page
+* The display page will display all the items listed in the database. It will contain an image, the name, a small description and a price. The user can interact with each item by adding to cart.
