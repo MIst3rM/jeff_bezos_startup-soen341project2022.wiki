@@ -8,7 +8,7 @@
 * [Meeting Minutes 4](https://github.com/jaspreet305/jeff_bezos_startup-soen341project2022/wiki/Meeting-Minutes-4)
 
 ### Sprint 3
-*[Meeting Minutes 5]()
-*[Meeting Minutes 6](https://github.com/MIst3rM/jeff_bezos_startup-soen341project2022/wiki/Meeting-Minutes-6)
+* [Meeting Minutes 5]()
+* [Meeting Minutes 6](https://github.com/MIst3rM/jeff_bezos_startup-soen341project2022/wiki/Meeting-Minutes-6)
 
 ### Sprint 4
