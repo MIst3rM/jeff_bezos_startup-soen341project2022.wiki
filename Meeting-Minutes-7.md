@@ -21,5 +21,5 @@ No members were Absent
 + Next meeting: April 6 @ 4PM?
 ```
 
-### Minutes submitted by: Alexander Santelli
+### Minutes submitted by: Ryan Kim
 ### Minutes approved by: N/A
