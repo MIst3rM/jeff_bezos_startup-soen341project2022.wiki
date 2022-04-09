@@ -20,7 +20,7 @@ No members were Absent
     
 ### Adjournment
 ```diff 
-- Meeting ended @ 5:30Pm
+- Meeting ended @ 4PM
 ```
 
 ### Minutes submitted by: Ryan Kim
