@@ -13,7 +13,7 @@ No members were Absent
 - Start creating the slides for the presentation
 - Go over the presentation requirements (on time, content, architecture)
 - Discuss the development and what needs to be completed (seller item lists, store cart frontend)
-
+- Individual and group reports are due on April 17th, 2022
 
 ### Additions to the Agenda
 
